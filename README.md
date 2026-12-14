@@ -93,7 +93,7 @@ Sürdürülebilir e-ticaret. Satıcıların çevre skorunu **AI** ile hesaplar; 
 ### `$ cat ~/.arsenal`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,dart,flutter,bash,linux,kali,git,github,githubactions,docker,vscode&theme=dark&perline=12" />
+  <img src="https://skillicons.dev/icons?i=python,dart,flutter,bash,kali,github,docker,vscode&theme=dark&perline=8" />
 </p>
 
 <p align="center">
