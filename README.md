@@ -122,10 +122,6 @@ Sürdürülebilir e-ticaret. Satıcıların çevre skorunu **AI** ile hesaplar; 
   <img src="https://streak-stats.demolab.com/?user=muhammedaliuzunn&hide_border=true&background=0d1117&stroke=39FF14&ring=39FF14&fire=39FF14&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=39FF14&sideLabels=39FF14&dates=8b949e" width="100%"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammedaliuzunn&bg_color=0d1117&color=39FF14&line=39FF14&point=FFFFFF&area=true&area_color=39FF14&hide_border=true&radius=6" width="100%"/>
-</p>
-
 ---
 
 ### `$ tail -f /var/log/contributions.log`
