@@ -124,17 +124,6 @@ Sürdürülebilir e-ticaret. Satıcıların çevre skorunu **AI** ile hesaplar; 
 
 ---
 
-### `$ tail -f /var/log/contributions.log`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhammedaliuzunn/muhammedaliuzunn/output/github-contribution-grid-snake-dark.svg">
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/muhammedaliuzunn/muhammedaliuzunn/output/github-contribution-grid-snake.svg">
-  </picture>
-</p>
-
----
-
 <div align="center">
 
 ```console
