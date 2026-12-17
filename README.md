@@ -14,20 +14,10 @@
 
 ---
 
-```console
-┌──(ali㉿kali)-[~]
-└─$ neofetch --profile
-
-        ██████████████          ali@kali
-      ██              ██        ─────────────────────────────────────
-    ██   ▄▄▄    ▄▄▄     ██      Role ........ Cybersecurity Developer
-    ██  █████  █████    ██                    & Big Data Analytics Student
-    ██   ▀▀▀    ▀▀▀     ██      OS .......... Kali Linux / Windows 11
-    ██        ▄▄        ██      Focus ....... threat detection, log & data analysis
-      ██   ▀▀▀▀▀▀▀▀   ██        Now ......... local LLM / RAG assistants
-        ██          ██          Status ...... [ ONLINE ] open to collaboration
-          ██████████
-```
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/card-mobile.svg">
+  <img src="assets/card.svg" width="100%" alt="Ali: Cybersecurity Developer and Big Data Analytics Student. Focus: threat detection, log and data analysis. Now: local LLM / RAG assistants. Open to collaboration."/>
+</picture>
 
 ---
 
@@ -68,22 +58,10 @@ Açık kaynak **IDS/IPS**. SYN/ICMP Flood, Nmap taraması, MITM ve DNS Tunneling
 
 ### `$ cat ~/.arsenal`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,dart,flutter,bash,kali,docker,githubactions&theme=dark&perline=8" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Plotly-0d1117?style=for-the-badge&logo=plotly&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/LLM_%2F_RAG-0d1117?style=for-the-badge"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Scapy-0d1117?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Metasploit-0d1117?style=for-the-badge&logo=metasploit&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=39FF14"/>
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/arsenal-mobile.svg">
+  <img src="assets/arsenal.svg" width="100%" alt="Languages: Python, JavaScript, Dart, Flutter, Bash. Data and AI: Pandas, Plotly, Streamlit, LLM / RAG. Security: Kali, Nmap, Wireshark, Scapy, Metasploit, Burp Suite. DevOps: Docker, GitHub Actions."/>
+</picture>
 
 ---
 
