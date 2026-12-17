@@ -60,7 +60,7 @@ Açık kaynak **IDS/IPS**. SYN/ICMP Flood, Nmap taraması, MITM ve DNS Tunneling
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/arsenal-mobile.svg">
-  <img src="assets/arsenal.svg" width="100%" alt="Built with: Python, JavaScript, Dart, Flutter, Pandas, Plotly, Streamlit, Gemini API, Scapy, Nmap, Kali Linux, GitHub Actions."/>
+  <img src="assets/arsenal.svg" width="100%" alt="Built with: Python, JavaScript, Dart, Flutter, Pandas, Plotly, Streamlit, Scapy, Nmap, Kali Linux, GitHub Actions."/>
 </picture>
 
 ---
