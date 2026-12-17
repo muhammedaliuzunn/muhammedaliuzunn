@@ -276,10 +276,10 @@ text{font:13.5px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
 <rect class="scan" x="20" y="53" width="2" height="183" fill="#39FF14" style="--w:381px"/>
 <text x="20" y="252" fill="#8b949e">3 anomalies found: <tspan fill="#39FF14">A L I</tspan></text>
 <text x="20" y="296" fill="#39FF14">role</text>
-<text x="88" y="296" fill="#e6edf3">Cybersecurity Developer</text>
-<text x="88" y="321" fill="#e6edf3">&amp; Big Data Analytics Student</text>
+<text x="88" y="296" fill="#e6edf3">Big Data Analytics Student</text>
+<text x="88" y="321" fill="#e6edf3">building security tools with AI</text>
 <text x="20" y="346" fill="#39FF14">os</text>
-<text x="88" y="346" fill="#e6edf3">Kali Linux / Windows 11</text>
+<text x="88" y="346" fill="#e6edf3">Windows 11, 1+ year on Kali Linux</text>
 <text x="20" y="371" fill="#39FF14">focus</text>
 <text x="88" y="371" fill="#e6edf3">threat detection, log &amp; data analysis</text>
 <text x="20" y="396" fill="#39FF14">now</text>
