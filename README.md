@@ -16,7 +16,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/card-mobile.svg">
-  <img src="assets/card.svg" width="100%" alt="Ali: Cybersecurity Developer and Big Data Analytics Student. Focus: threat detection, log and data analysis. Now: local LLM / RAG assistants. Open to collaboration."/>
+  <img src="assets/card.svg" width="100%" alt="Ali: Big Data Analytics Student building security tools with AI. Focus: threat detection, log and data analysis. Now: local LLM / RAG assistants. Open to collaboration."/>
 </picture>
 
 ---
@@ -56,11 +56,11 @@ Açık kaynak **IDS/IPS**. SYN/ICMP Flood, Nmap taraması, MITM ve DNS Tunneling
 
 ---
 
-### `$ cat ~/.arsenal`
+### `$ cat ~/built-with`
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/arsenal-mobile.svg">
-  <img src="assets/arsenal.svg" width="100%" alt="Languages: Python, JavaScript, Dart, Flutter, Bash. Data and AI: Pandas, Plotly, Streamlit, LLM / RAG. Security: Kali, Nmap, Wireshark, Scapy, Metasploit, Burp Suite. DevOps: Docker, GitHub Actions."/>
+  <img src="assets/arsenal.svg" width="100%" alt="Built with: Python, JavaScript, Dart, Flutter, Pandas, Plotly, Streamlit, Gemini API, Scapy, Nmap, Kali Linux, GitHub Actions."/>
 </picture>
 
 ---
